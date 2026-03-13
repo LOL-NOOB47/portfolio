@@ -3,13 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import { useScroll } from "framer-motion";
 
-const FRAME_COUNT = 113;
+const FRAME_COUNT = 153;
 
 // A helper to format the frame name
-// The files are named: frame_000_delay-0.052s.webp etc.
+// The files are named: frame_000_delay-0.041s.webp etc.
 const getFramePath = (index: number) => {
   const paddedIndex = index.toString().padStart(3, "0");
-  return `/sequence/frame_${paddedIndex}_delay-0.052s.webp`;
+  return `/sequence/frame_${paddedIndex}_delay-0.041s.webp`;
 };
 
 export default function ScrollyCanvas() {
